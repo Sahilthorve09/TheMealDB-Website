@@ -1,0 +1,37 @@
+.random-meal-btn {
+  background: transparent;
+  color: var(--text-primary);
+  border: 2px solid var(--secondary-color);
+  padding: 12px 30px;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1rem;
+  animation: fadeIn 0.8s ease-out 0.4s backwards;
+}
+
+.random-meal-btn:hover {
+  background: var(--secondary-color);
+  color: var(--dark-bg);
+  box-shadow: 0 0 20px rgba(78, 205, 196, 0.4);
+  transform: translateY(-2px);
+}
+
+.random-meal-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.dice-icon {
+  font-size: 1.4rem;
+  transition: transform 0.5s ease;
+}
+
+.random-meal-btn:hover .dice-icon {
+  transform: rotate(180deg);
+}
